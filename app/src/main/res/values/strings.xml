@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Recetas Mexicanas</string>
+    <string name="desc_logo">Logo de la aplicación</string>
+    <string name="titulo_recetas_mexicanas">Recetas Mexicanas</string>
+    <string name="error_conexion">Error de conexión. Verifica tu internet.</string>
+    <string name="error_datos_nulos">No se pudieron cargar los datos.</string>
+    <string name="error_general">Ocurrió un error inesperado.</string>
+    <string name="label_categoria">Categoría:</string>
+    <string name="label_dificultad">Dificultad:</string>
+    <string name="label_tiempo">Tiempo:</string>
+    <string name="label_porciones">Porciones:</string>
+    <string name="label_calorias">Calorías:</string>
+    <string name="label_descripcion">Descripción</string>
+    <string name="label_ingredientes">Ingredientes</string>
+    <string name="label_instrucciones">Instrucciones</string>
+</resources>
